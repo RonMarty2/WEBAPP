@@ -22,3 +22,4 @@ Una lista corta: **Pasa / No pasa**, y por cada problema el archivo y la línea.
 ## Revisión de UI y rediseños (23-11, ideas de hallmark y taste-skill)
 - Si el cambio rediseña una pantalla existente, comprueba que **ningún botón, enlace, ruta o acción previa se perdió ni quedó desconectado** (salvo pedido explícito).
 - Si hay textos nuevos visibles (títulos, botones, mensajes), señala clichés genéricos de IA y pide verificación visual en navegador antes de dar por buena la interfaz.
+- **Higiene visual (07-12, ideas de `gemini-frontend-design`):** marca como hallazgo `transition: all` / `transition-all`, texto `< 13px` arriba del pliegue, adornos falsos (*eyebrows* en mayúsculas, badges decorativos no interactivos, tarjetas anidadas sin necesidad) y pantallas de app/herramienta ocultas detrás de un banner `100vh`; exige verificación visual en escritorio y móvil (`390x844`).
